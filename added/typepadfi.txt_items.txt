@@ -1,0 +1,12 @@
+blog:alvari.typepad.fi
+blog:firmanblogi.typepad.fi
+blog:kantvikinpurjehtijat.typepad.fi
+blog:matkakarhu.typepad.fi
+blog:mocca.typepad.fi
+blog:tku.typepad.fi
+blog:toiveajattelija.typepad.fi
+blog:typepad.fi
+blog:wildcard.typepad.fi
+blog:worsa.typepad.fi
+blog:www.typepad.fi
+blog:www.worsa.typepad.fi
